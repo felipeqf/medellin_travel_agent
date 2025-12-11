@@ -34,7 +34,7 @@ export default function Map(props) {
     }
 
     const script = document.createElement("script");
-    script.src = `https://maps.googleapis.com/maps/api/js?key=AIzaSyC5BtEG-P2QMDZLyy_MmHJ9dOopz_J2Ggg&libraries=routes&callback=initMap`;
+    script.src = `https://maps.googleapis.com/maps/api/js?key={MAPS_API_KEY}&libraries=routes&callback=initMap`;
     script.async = true;
     script.defer = true;
 
