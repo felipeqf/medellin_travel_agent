@@ -1,0 +1,22 @@
+services:
+  mcp:
+    build:
+      context: ./mcp
+    ports:
+      - "8080:8080"
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  backend:
+    build:
+      context: ./back-end
+    ports:
+      - "8000:8000"
+    environment:
+      - MCP_SERVER_URL=http://mcp:8080/sse
+      - PYTHONUNBUFFERED=1
+    env_file:
+      - .env
+    depends_on:
+      - mcp
+

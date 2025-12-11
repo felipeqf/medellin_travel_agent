@@ -1,0 +1,226 @@
+{
+  "Museo de Antioquia": {
+    "name": "Museo de Antioquia (Entrada Principal)",
+    "coords": "6.25220,-75.56630"
+  },
+  "Plaza Botero": {
+    "name": "Plaza Botero (Frente a Museo de Antioquia)",
+    "coords": "6.25200,-75.56650"
+  },
+  "Casa de la Memoria": {
+    "name": "Museo Casa de la Memoria (Entrada)",
+    "coords": "6.24150,-75.56500"
+  },
+  "Museo de Arte Moderno MAMM": {
+    "name": "Museo de Arte Moderno de Medellin (MAMM)",
+    "coords": "6.23430,-75.57850"
+  },
+  "Museo El Castillo": {
+    "name": "Museo El Castillo (Entrada)",
+    "coords": "6.18840,-75.56830"
+  },
+  "Museo Pedro Nel Gomez": {
+    "name": "Casa Museo Pedro Nel Gomez (Entrada)",
+    "coords": "6.27380,-75.56150"
+  },
+  "Museo Cementerio San Pedro": {
+    "name": "Museo Cementerio San Pedro (Entrada)",
+    "coords": "6.27300,-75.56300"
+  },
+  "Palacio de la Cultura Rafael Uribe Uribe": {
+    "name": "Palacio de la Cultura Rafael Uribe Uribe (Entrada)",
+    "coords": "6.25050,-75.56700"
+  },
+  "Casa Museo La Bastilla": {
+    "name": "Casa Museo La Bastilla (Centro)",
+    "coords": "6.24900,-75.56900"
+  },
+  "Casa Museo Otraparte": {
+    "name": "Casa Museo Otraparte - Envigado",
+    "coords": "6.18020,-75.57800"
+  },
+  "Parque Explora": {
+    "name": "Parque Explora (Entrada Principal)",
+    "coords": "6.27100,-75.56500"
+  },
+  "Acuario Parque Explora": {
+    "name": "Acuario Parque Explora",
+    "coords": "6.27090,-75.56480"
+  },
+  "Planetario de Medellin": {
+    "name": "Planetario de Medellin (Entrada)",
+    "coords": "6.27000,-75.56550"
+  },
+  "Jardin Botanico": {
+    "name": "Jardin Botanico Joaquin Antonio Uribe (Entrada Principal)",
+    "coords": "6.26900,-75.56450"
+  },
+  "Orquideorama": {
+    "name": "Orquideorama (Referencia Jardín Botanico)",
+    "coords": "6.26920,-75.56400"
+  },
+  "Parque Norte": {
+    "name": "Parque Norte (Entrada Principal)",
+    "coords": "6.27500,-75.56400"
+  },
+  "Parque de los Deseos": {
+    "name": "Parque de los Deseos",
+    "coords": "6.27250,-75.56600"
+  },
+  "Parque de los Pies Descalzos": {
+    "name": "Parque de los Pies Descalzos (EPM)",
+    "coords": "6.24200,-75.57400"
+  },
+  "Zoologico Santa Fe": {
+    "name": "Parque Zoologico Santa Fe (Entrada)",
+    "coords": "6.20850,-75.57650"
+  },
+  "Parques del Rio Medellin": {
+    "name": "Parques del Rio Medellin (Zona Centro)",
+    "coords": "6.23900,-75.58000"
+  },
+  "Parque Bicentenario": {
+    "name": "Parque Bicentenario",
+    "coords": "6.24800,-75.56500"
+  },
+  "Pueblito Paisa": {
+    "name": "Pueblito Paisa - Cima del Cerro Nutibara",
+    "coords": "6.23660,-75.58430"
+  },
+  "Cerro Nutibara": {
+    "name": "Cerro Nutibara (Entrada Principal)",
+    "coords": "6.23350,-75.58400"
+  },
+  "Parque Arvi": {
+    "name": "Estacion Arvi (Metro Cable L)",
+    "coords": "6.2756264,-75.5001438"
+  },
+  "Cerro El Volador": {
+    "name": "Cerro El Volador (Entrada Norte)",
+    "coords": "6.27700,-75.57800"
+  },
+  "Cerro Pan de Azucar": {
+    "name": "Cerro Pan de Azucar (Acceso)",
+    "coords": "6.25750,-75.52500"
+  },
+  "Mirador de Las Palmas": {
+    "name": "Mirador de Las Palmas",
+    "coords": "6.18500,-75.55300"
+  },
+  "Mirador de San Felix": {
+    "name": "Mirador de San Felix",
+    "coords": "6.33000,-75.58500"
+  },
+  "Mirador del Cerro El Picacho": {
+    "name": "Mirador del Cerro El Picacho",
+    "coords": "6.30000,-75.56800"
+  },
+  "Comuna 13 - Graffitour": {
+    "name": "Graffitour Comuna 13 (Escaleras Electricas)",
+    "coords": "6.2487922,-75.624107"
+  },
+  "Escaleras Electricas Comuna 13": {
+    "name": "Escaleras Electricas Comuna 13 (Inicio)",
+    "coords": "6.2492467,-75.6215533"
+  },
+  "Teleferico Metrocable Linea L": {
+    "name": "Estacion Arvi (Linea L)",
+    "coords": "6.27879,-75.51450"
+  },
+  "Metrocable Santo Domingo": {
+    "name": "Estacion Santo Domingo (Linea K)",
+    "coords": "6.28700,-75.54800"
+  },
+  "Estacion Parque Berrio": {
+    "name": "Estacion Parque Berrio (Metro)",
+    "coords": "6.25050,-75.56800"
+  },
+  "Estacion San Antonio": {
+    "name": "Estacion San Antonio (Metro)",
+    "coords": "6.24650,-75.57000"
+  },
+  "Tranvia de Medellin": {
+    "name": "Tranvia de Medellin - Estacion San Antonio",
+    "coords": "6.24650,-75.57000"
+  },
+  "Parque Lleras": {
+    "name": "Parque Lleras",
+    "coords": "6.20810,-75.56900"
+  },
+  "Provenza": {
+    "name": "Provenza (Zona Gastronomica)",
+    "coords": "6.2075067,-75.56612"
+  },
+  "Manila": {
+    "name": "Barrio Manila (Zona Gastronomica)",
+    "coords": "6.20900,-75.57200"
+  },
+  "Boulevard de la 70": {
+    "name": "Boulevard de la 70",
+    "coords": "6.25400,-75.58900"
+  },
+  "Avenida Jardin": {
+    "name": "Avenida Jardin (Laureles)",
+    "coords": "6.25000,-75.59600"
+  },
+  "La 33": {
+    "name": "Avenida La 33",
+    "coords": "6.23800,-75.58800"
+  },
+  "La 10": {
+    "name": "Avenida La 10 (Bares El Poblado)",
+    "coords": "6.20450,-75.57200"
+  },
+  "Milla de Oro": {
+    "name": "Milla de Oro (El Poblado)",
+    "coords": "6.20200,-75.57300"
+  },
+  "Centro Comercial Santafe": {
+    "name": "Centro Comercial Santafe (Entrada Principal)",
+    "coords": "6.19500,-75.57450"
+  },
+  "Centro Comercial El Tesoro": {
+    "name": "Centro Comercial El Tesoro (Entrada Principal)",
+    "coords": "6.18500,-75.55800"
+  },
+  "Centro Comercial Mayorca": {
+    "name": "Centro Comercial Mayorca - Sabaneta",
+    "coords": "6.16600,-75.60300"
+  },
+  "Catedral Metropolitana": {
+    "name": "Catedral Metropolitana de Medellin (Entrada)",
+    "coords": "6.24850,-75.56500"
+  },
+  "Basilica de La Candelaria": {
+    "name": "Basilica de Nuestra Senora de La Candelaria (Entrada)",
+    "coords": "6.25000,-75.56850"
+  },
+  "Edificio Coltejer": {
+    "name": "Edificio Coltejer",
+    "coords": "6.24830,-75.56950"
+  },
+  "Estadio Atanasio Girardot": {
+    "name": "Estadio Atanasio Girardot (Entrada Principal)",
+    "coords": "6.25600,-75.58500"
+  },
+  "Parque Ambiental La Frontera": {
+    "name": "Parque Ambiental La Frontera",
+    "coords": "6.17700,-75.57800"
+  },
+  "Parque de las Luces": {
+    "name": "Parque de las Luces",
+    "coords": "6.24800,-75.57400"
+  },
+  "Plaza Cisneros": {
+    "name": "Plaza Cisneros",
+    "coords": "6.24800,-75.57450"
+  },
+  "Guatape": {
+    "name": "Guatape",
+    "coords": "6.2311585,-75.1765902"
+  },
+  "Centro Administrativo La Alpujarra": {
+    "name": "Centro Administrativo La Alpujarra",
+    "coords": "6.24250,-75.57350"
+  }
+}
